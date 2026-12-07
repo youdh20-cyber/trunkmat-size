@@ -1,0 +1,8 @@
+# 공개 저장소에는 호환표 페이지와 타입 사진만 올립니다
+*
+!index.html
+!.gitignore
+!.nojekyll
+!img/
+!img/type-a.jpg
+!img/type-b.jpg
